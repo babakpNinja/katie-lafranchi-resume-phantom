@@ -1,0 +1,12 @@
+{
+  "name": "katie-lafranchi-resume",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive online resume for Katie LaFranchi — Fractional HR Partner.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

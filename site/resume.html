@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Katie LaFranchi — Résumé</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  @page { size: A4; margin: 14mm 15mm; }
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--ink:#1c1a22;--soft:#52505c;--plum:#4c3a6e;--gold:#a9854f;--line:#e2ddd4}
+  body{font-family:"Inter",sans-serif;color:var(--ink);font-size:10.2px;line-height:1.5}
+  h1,h2,h3,.serif{font-family:"Fraunces",Georgia,serif}
+  .sheet{max-width:780px;margin:0 auto}
+
+  header{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid var(--plum);padding-bottom:12px}
+  header .name{font-size:30px;font-weight:600;letter-spacing:-.01em;line-height:1}
+  header .title{font-size:12.5px;color:var(--plum);font-weight:600;margin-top:5px;font-family:"Fraunces",serif;font-style:italic}
+  header .contact{text-align:right;font-size:9.4px;color:var(--soft);line-height:1.7}
+  header .contact b{color:var(--ink)}
+
+  .tagline{margin:11px 0 0;font-family:"Fraunces",serif;font-style:italic;color:var(--gold);font-size:11.5px}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:14px}
+  section{margin-top:15px}
+  .sec-h{font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--plum);border-bottom:1px solid var(--line);padding-bottom:4px;margin-bottom:9px}
+
+  .summary{color:var(--soft);font-size:10.4px;line-height:1.6}
+
+  .job{margin-bottom:11px}
+  .job .row{display:flex;justify-content:space-between;align-items:baseline}
+  .job .role{font-weight:600;font-size:11px}
+  .job .when{font-size:9px;color:var(--soft);white-space:nowrap;padding-left:8px}
+  .job .org{color:var(--plum);font-weight:600;font-size:9.6px;margin:1px 0 3px}
+  .job ul{margin:0;padding-left:14px}
+  .job li{color:var(--soft);margin-bottom:2px}
+
+  .skills{display:flex;flex-wrap:wrap;gap:5px}
+  .skills span{background:#f1ece3;border:1px solid var(--line);border-radius:20px;padding:3px 9px;font-size:9px;color:var(--ink)}
+
+  .list li{list-style:none;padding-left:13px;position:relative;color:var(--soft);margin-bottom:5px}
+  .list li::before{content:"";position:absolute;left:0;top:6px;width:5px;height:5px;border-radius:50%;background:var(--gold)}
+  .list b{color:var(--ink)}
+
+  .foot{margin-top:16px;border-top:1px solid var(--line);padding-top:7px;font-size:8.4px;color:var(--soft);display:flex;justify-content:space-between}
+</style>
+</head>
+<body>
+  <div class="sheet">
+    <header>
+      <div>
+        <div class="name">Katie LaFranchi</div>
+        <div class="title">Fractional HR Partner &middot; People Operations Leader</div>
+      </div>
+      <div class="contact">
+        📍 <b>Austin, Texas</b><br/>
+        in/kwlhr · linkedin.com/in/kwlhr<br/>
+        Amplēo — Fractional HR Partner
+      </div>
+    </header>
+
+    <p class="tagline">Straight HR — no jargon, no fluff. Build your people foundation before things break.</p>
+
+    <section>
+      <div class="sec-h">Profile</div>
+      <p class="summary">
+        People Operations leader with nearly two decades building and running HR for global and
+        high-growth organizations. Career spans senior HR leadership at <b>Amazon</b> and an
+        <b>HR Business Partner Manager</b> tenure at <b>Google</b>, through to current work as a
+        <b>Fractional HR Partner at Amplēo</b>. Known for a direct, practical, data-driven style —
+        translating people strategy into structures, rewards, and culture that let companies scale
+        without breaking. Speaker and advocate for human skills in modern HR.
+      </p>
+    </section>
+
+    <div class="grid">
+      <div>
+        <section>
+          <div class="sec-h">Experience</div>
+
+          <div class="job">
+            <div class="row"><span class="role">Fractional HR Partner</span><span class="when">Current</span></div>
+            <div class="org">Amplēo · Austin, TX</div>
+            <ul>
+              <li>Senior, fractional People Operations for growing companies that need CHRO-level judgment without a full-time hire.</li>
+              <li>Org design, total rewards, compliance, performance, and culture — scoped to high-leverage outcomes.</li>
+            </ul>
+          </div>
+
+          <div class="job">
+            <div class="row"><span class="role">HR Executive / People Leadership</span><span class="when">Prior</span></div>
+            <div class="org">Amazon</div>
+            <ul>
+              <li>Senior HR leadership inside one of the world's largest, fastest-moving operating environments.</li>
+              <li>Partnered with business leaders on scaling teams, talent, and org health.</li>
+            </ul>
+          </div>
+
+          <div class="job">
+            <div class="row"><span class="role">HR Business Partner Manager</span><span class="when">2012 →</span></div>
+            <div class="org">Google · Mountain View, CA</div>
+            <ul>
+              <li>Drove people strategy, org health, and talent programs with leadership at global scale.</li>
+              <li>Coached managers through performance, development, and change.</li>
+            </ul>
+          </div>
+
+          <div class="job">
+            <div class="row"><span class="role">People Operations &amp; HR Systems</span><span class="when">Earlier</span></div>
+            <div class="org">High-growth tech &amp; software</div>
+            <ul>
+              <li>Built foundational HR systems and operations — the groundwork for a career scaling people functions.</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+
+      <div>
+        <section>
+          <div class="sec-h">Core Expertise</div>
+          <div class="skills">
+            <span>Org Design &amp; Scaling</span><span>People Strategy</span><span>Total Rewards</span>
+            <span>Talent &amp; Performance</span><span>Culture &amp; Change</span><span>HR Compliance</span>
+            <span>Comp &amp; Benefits</span><span>Leadership Coaching</span><span>People Analytics</span>
+          </div>
+        </section>
+
+        <section>
+          <div class="sec-h">What Clients Get</div>
+          <ul class="list">
+            <li><b>Big-tech depth.</b> People leadership honed inside Google &amp; Amazon-scale orgs.</li>
+            <li><b>Founder-friendly.</b> Senior HR on a fractional basis — right-sized for startups.</li>
+            <li><b>Straight talk.</b> Candid, decisive guidance; no corporate fog.</li>
+            <li><b>Human-skills champion.</b> Liberal-arts thinking &amp; judgment at the center of HR.</li>
+          </ul>
+        </section>
+
+        <section>
+          <div class="sec-h">Voice &amp; Speaking</div>
+          <ul class="list">
+            <li>Speaker &amp; commentator on the real, strategic role of modern HR.</li>
+            <li>Champion of human skills and the liberal arts in people leadership.</li>
+            <li>Brand ethos: <b>fractional HR, full opinions.</b></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+
+    <div class="foot">
+      <span>Katie LaFranchi — Résumé</span>
+      <span>linkedin.com/in/kwlhr</span>
+    </div>
+  </div>
+</body>
+</html>
